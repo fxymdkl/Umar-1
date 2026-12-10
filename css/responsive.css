@@ -1,0 +1,189 @@
+@media (max-width: 1280px) {
+  .section-1,
+  .section-3,
+  .section-5 {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .section-2,
+  .section-4 {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .h-1 {
+    font-size: 70px;
+  }
+
+  .section-1 h1,
+  .top h1,
+  .sec-3-main h1,
+  .sec-5-left h1 {
+    font-size: 56px;
+  }
+}
+
+.base {
+  min-height: 500px;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+.pabsolute {
+  width: 45%;
+  object-fit: cover;
+  object-position: left;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 60%);
+  mask-image: linear-gradient(to right, transparent, #000 60%);
+}
+
+.sec-2-left {
+  max-width: 640px;
+  align-items: flex-start;
+}
+
+.sec-2-left img {
+  width: 48%;
+}
+
+.sec-2-left img + img {
+  margin-left: -22%;
+  margin-top: 20px;
+}
+
+.sec-2-left img + img + img {
+  margin-top: 45px;
+}
+
+.logo img {
+  width: 180px;
+}
+
+@media (max-width: 976px) {
+  .navbar {
+    padding: 14px 16px;
+  }
+
+  .navbar li:not(:first-child),
+  .navbar .btn-1 {
+    display: none;
+  }
+
+  .navbar::after {
+    content: "≡";
+    color: #f5333f;
+    font-size: 34px;
+  }
+
+  .sec-2-left {
+    max-width: 100%;
+  }
+
+  .base {
+    min-height: 0;
+    padding: 40px 16px;
+  }
+
+  .h-1 {
+    font-size: 44px;
+  }
+
+  .p-1 {
+    font-size: 17px;
+  }
+
+  .pabsolute {
+    opacity: 0.4;
+  }
+
+  .sec-0 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    padding: 25px 16px;
+  }
+
+  .sec-0 img {
+    width: 90px;
+    height: 35px;
+  }
+
+  .section-1,
+  .section-2,
+  .top,
+  .bottom,
+  .section-4,
+  .section-5 {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .section-1,
+  .section-3,
+  .section-5 {
+    margin: 30px 16px;
+    padding: 35px 20px;
+    gap: 20px;
+  }
+
+  .section-1 h1,
+  .top h1,
+  .sec-3-main h1,
+  .sec-5-left h1 {
+    font-size: 36px;
+  }
+
+  .top br {
+    display: none;
+  }
+
+  .sec-2-left,
+  .sec-2-right,
+  .sec-3-main,
+  .image,
+  .sec-5-left,
+  .sec-5-right,
+  .bottom p {
+    width: 100%;
+  }
+
+  .bottom p {
+    padding-right: 0;
+  }
+
+  .bottom p + p {
+    margin-top: 20px;
+    padding: 20px 0 0;
+    border-left: none;
+    border-top: 1px solid #777;
+  }
+
+  .image {
+    margin-top: 30px;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 976px) {
+  .sec-2-left,
+  .sec-2-right,
+  .image {
+    max-width: 420px;
+    align-self: center;
+  }
+
+  .sec-0 img {
+    width: 90px;
+    height: 35px;
+  }
+
+  .logo img {
+    width: 140px;
+  }
+}
